@@ -1,0 +1,187 @@
+/* ============================================
+   MODE.CSS — Theme Switching Styles
+   ============================================ */
+
+/* Dark Mode Variables */
+.dark-mode {
+    --bg-light: #0f172a;
+    --white: #1e293b;
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    --dark-blue: #020617;
+    --tech-blue: #38bdf8;
+    --nav-bg: rgba(15, 23, 42, 0.9);
+}
+
+/* Light Mode Overrides (Optional, if different from default) */
+.light-mode {
+    --bg-light: #f8fafc;
+    --white: #ffffff;
+    --text-main: #334155;
+    --text-muted: #64748b;
+}
+
+/* Smooth Transition */
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Specific Dark Mode Adjustments */
+.dark-mode .navbar {
+    background: var(--nav-bg);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.dark-mode .nav-links li a {
+    color: var(--text-main);
+}
+
+.dark-mode .top-bar {
+    background: var(--dark-blue);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.dark-mode .hero-3d-section {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+.dark-mode .hero-video-overlay {
+    background: rgba(15, 23, 42, 0.6);
+}
+
+.dark-mode .text-dark {
+    color: var(--text-main);
+}
+
+.dark-mode .feature-card {
+    background: rgba(30, 41, 59, 0.95);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.dark-mode .card-details p {
+    color: var(--text-muted);
+}
+
+.dark-mode .about-section {
+    background-color: #064e3b;
+    background-image: 
+        radial-gradient(at 0% 0%, #065f46 0px, transparent 60%),
+        radial-gradient(at 100% 100%, #022c22 0px, transparent 60%);
+}
+
+.dark-mode .about-text p {
+    color: #cbd5e1;
+}
+
+.dark-mode .stat-item {
+    background: #1e293b;
+}
+
+.dark-mode .p-feature {
+    background: #1e293b;
+    color: var(--text-main);
+}
+
+.dark-mode .why-card {
+    background: #1e293b;
+    border-color: rgba(255, 255, 255, 0.05);
+}
+
+.dark-mode .footer {
+    background: #020617;
+}
+
+/* Theme Switcher UI Styles */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.theme-switcher {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px;
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 30px;
+    transition: var(--transition);
+}
+
+.dark-mode .theme-switcher {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.theme-icon {
+    cursor: pointer;
+    font-size: 14px;
+    color: var(--text-muted);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+.theme-icon:hover {
+    color: var(--tech-blue);
+    background: rgba(0, 0, 0, 0.05);
+    transform: translateY(-1px);
+}
+
+.dark-mode .theme-icon:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--white);
+}
+
+.theme-icon.active {
+    color: var(--white);
+    background: var(--tech-blue);
+    box-shadow: 0 2px 8px rgba(30, 136, 229, 0.4);
+}
+
+/* Tooltip style */
+.theme-icon::after {
+    content: attr(title);
+    position: absolute;
+    bottom: -35px;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1100;
+}
+
+.theme-icon:hover::after {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* Responsive adjustment for theme switcher */
+@media (max-width: 768px) {
+    .theme-switcher {
+        gap: 4px;
+    }
+    
+    .theme-icon {
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+    }
+    
+    .nav-actions {
+        gap: 10px;
+    }
+}

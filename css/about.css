@@ -1,0 +1,670 @@
+/* ============================================
+   ABOUT.CSS — KMS Technologies About Page
+   ============================================ */
+
+/* HERO / BREADCRUMB */
+.about-hero {
+  background: #f8fbfb;
+  padding: 40px 20px;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid #eef2f2;
+}
+
+.about-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-breadcrumb a {
+  color: var(--text-muted);
+  transition: var(--transition);
+}
+
+.about-breadcrumb a:hover {
+  color: var(--tech-blue);
+}
+
+.bc-active {
+  color: var(--dark-blue);
+  font-weight: 600;
+  border-bottom: 2px solid #ff9800;
+  /* Matching the orange underline in image */
+}
+
+.about-hero h1 {
+  display: none;
+  /* The actual content has the title in the intro section */
+}
+
+/* ABOUT INTRO SECTION */
+.about-intro-section {
+  padding: 80px 20px;
+  background: #fff;
+}
+
+.about-section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--dark-blue);
+  text-transform: uppercase;
+  margin-bottom: 40px;
+  position: relative;
+  display: block;
+}
+
+.about-section-title::after {
+  content: '';
+  position: absolute;
+  width: 80px;
+  height: 4px;
+  background: #ff9800;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+.about-intro-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 60px;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 60px auto 0;
+}
+
+.about-intro-text p {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.about-intro-text strong {
+  color: #333;
+}
+
+.about-btn-cta {
+  display: inline-block;
+  padding: 14px 35px;
+  border: 2px solid #ff9800;
+  color: var(--tech-blue);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: var(--transition);
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
+
+.about-btn-cta:hover {
+  background: #ff9800;
+  color: #fff;
+}
+
+.about-intro-img {
+  position: relative;
+}
+
+.about-img-card {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.about-img-card img {
+  width: 100%;
+  border-radius: 15px;
+  display: block;
+}
+
+/* MISSION & VISION */
+.about-mission-section {
+  background: #f8fbfb;
+  padding: 80px 20px;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 60px auto 0;
+}
+
+.mission-card {
+  background: #f0f4f8;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  border: 1px solid #dce4eb;
+  border-top: 4px solid transparent;
+}
+
+.mission-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  border-top-color: var(--tech-blue);
+}
+
+.mc-icon {
+  font-size: 2.5rem;
+  color: var(--tech-blue);
+  margin-bottom: 20px;
+}
+
+.mission-card h3 {
+  font-size: 1.8rem;
+  color: var(--dark-blue);
+  margin-bottom: 20px;
+}
+
+.mission-card p {
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+/* WHY CHOOSE US */
+.about-why-section {
+  padding: 80px 20px;
+}
+
+.about-section-sub {
+  text-align: center;
+  max-width: 1100px;
+  margin: 0 auto 50px;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 50px;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.why-text-content p {
+  color: var(--text-muted);
+  line-height: 1.8;
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+}
+
+.why-list {
+  list-style: none;
+}
+
+.why-list li {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.wl-check {
+  width: 24px;
+  height: 24px;
+  background: #4CAF50;
+  color: #fff;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+.why-list li strong {
+  margin-right: 5px;
+}
+
+.why-visual {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.why-visual img {
+  width: 100%;
+  display: block;
+}
+
+
+
+/* NARRATIVE VISUAL CONTAINER */
+.narrative-visual {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.tech-glow-orb {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(96, 165, 250, 0.15) 0%, rgba(74, 222, 128, 0.05) 40%, transparent 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  /* animation: orbPulse 8s infinite alternate ease-in-out; */
+}
+
+@keyframes orbPulse {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.7;
+  }
+
+  100% {
+    transform: translate(-50%, -50%) scale(1.2);
+    opacity: 1;
+  }
+}
+
+.scene {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  text-align: center;
+  opacity: 0;
+  animation: sceneCycle 25s infinite ease-in-out;
+  pointer-events: none;
+}
+
+@keyframes sceneCycle {
+  0% { 
+    opacity: 0; 
+    transform: translateY(30px) scale(0.95); 
+  }
+  2%, 18% { 
+    opacity: 1; 
+    transform: translateY(0) scale(1); 
+    pointer-events: all;
+  }
+  20%, 100% { 
+    opacity: 0; 
+    transform: translateY(-30px) scale(1.05); 
+  }
+}
+
+.scene-2 {
+  animation-delay: 5s;
+}
+
+.scene-3 {
+  animation-delay: 10s;
+}
+
+.scene-4 {
+  animation-delay: 15s;
+}
+
+.scene-5 {
+  animation-delay: 20s;
+}
+
+
+
+.scene-title {
+  color: var(--dark-blue);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.scene-desc {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 90%;
+}
+
+.scene-anim-container {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #eef2f2;
+  border-radius: 50%;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+/* Scene 1: Mask vs Virus */
+.shield-mask {
+  font-size: 4rem;
+  color: var(--tech-blue);
+  z-index: 10;
+  filter: drop-shadow(0 0 20px rgba(13, 71, 161, 0.3));
+}
+
+.virus {
+  position: absolute;
+  font-size: 2rem;
+  color: #dc2626;
+  animation: virusAttack 2.5s infinite alternate ease-in-out;
+}
+
+.virus-left {
+  left: -30px;
+  top: 20px;
+  animation-delay: 0s;
+}
+
+.virus-right {
+  right: -30px;
+  bottom: 20px;
+  animation-delay: -1s;
+}
+
+@keyframes virusAttack {
+  0% {
+    transform: translate(-20px, -20px) scale(0.8);
+    opacity: 0.5;
+  }
+
+  100% {
+    transform: translate(10px, 10px) scale(1.2);
+    opacity: 1;
+    filter: drop-shadow(0 0 10px red);
+  }
+}
+
+/* Scene 2: Sanitizer */
+.hand-container {
+  position: relative;
+  font-size: 4rem;
+  color: #ea580c;
+  margin-right: 30px;
+}
+
+.germ-1,
+.germ-2 {
+  position: absolute;
+  font-size: 1rem;
+  color: #dc2626;
+  animation: germDie 5s infinite;
+}
+
+.germ-1 {
+  top: 10px;
+  left: 10px;
+}
+
+.germ-2 {
+  bottom: 10px;
+  right: 10px;
+  animation-delay: 0.5s;
+}
+
+.sanitizer-bottle {
+  font-size: 3.5rem;
+  color: var(--dark-blue);
+  position: relative;
+  animation: pumpAction 5s infinite;
+}
+
+@keyframes germDie {
+
+  0%,
+  40% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50%,
+  100% {
+    opacity: 0;
+    transform: scale(0);
+  }
+}
+
+@keyframes pumpAction {
+
+  0%,
+  30% {
+    transform: translateY(0) rotate(-10deg);
+  }
+
+  40% {
+    transform: translateY(10px) rotate(-10deg);
+  }
+
+  50%,
+  100% {
+    transform: translateY(0) rotate(-10deg);
+  }
+}
+
+/* Scene 3: PPE */
+.ppe-suit {
+  font-size: 5rem;
+  color: var(--dark-blue);
+  z-index: 10;
+  position: relative;
+}
+
+.protective-bubble {
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  right: -20px;
+  bottom: -20px;
+  border: 3px solid #22c55e;
+  border-radius: 50%;
+  animation: bubblePulse 2s infinite alternate;
+  box-shadow: inset 0 0 20px rgba(34, 197, 94, 0.2), 0 0 20px rgba(34, 197, 94, 0.2);
+}
+
+.hazard-bg {
+  position: absolute;
+  font-size: 8rem;
+  color: rgba(220, 38, 38, 0.15);
+  z-index: 1;
+  animation: slowSpin 10s linear infinite;
+}
+
+@keyframes bubblePulse {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.7;
+  }
+
+  100% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+}
+
+@keyframes slowSpin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Scene 4: Thermometer */
+.patient {
+  font-size: 4rem;
+  color: #475569;
+  margin-right: 40px;
+}
+
+.thermometer-scan {
+  position: relative;
+  font-size: 3rem;
+  color: #0ea5e9;
+  animation: thermoScan 5s infinite;
+}
+
+.scan-beam {
+  position: absolute;
+  left: -40px;
+  top: 20px;
+  width: 40px;
+  height: 4px;
+  background: #0ea5e9;
+  box-shadow: 0 0 10px #0ea5e9;
+  opacity: 0;
+  animation: beamFlash 5s infinite;
+}
+
+.temp-result {
+  position: absolute;
+  top: -30px;
+  left: -20px;
+  background: var(--tech-blue);
+  color: #fff;
+  font-size: 0.9rem;
+  padding: 4px 8px;
+  border-radius: 10px;
+  font-weight: bold;
+  opacity: 0;
+  animation: resultShow 5s infinite;
+}
+
+@keyframes thermoScan {
+
+  0%,
+  20% {
+    transform: translateY(-20px);
+  }
+
+  30%,
+  60% {
+    transform: translateY(0);
+  }
+
+  70%,
+  100% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes beamFlash {
+
+  0%,
+  30% {
+    opacity: 0;
+  }
+
+  35%,
+  45% {
+    opacity: 1;
+  }
+
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes resultShow {
+
+  0%,
+  45% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  50%,
+  80% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  85%,
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+/* Scene 5: Oximeter */
+.finger-ox {
+  font-size: 4rem;
+  color: #d97706;
+  transform: rotate(90deg);
+}
+
+.oximeter-device {
+  position: absolute;
+  font-size: 3rem;
+  color: var(--tech-blue);
+  left: 60px;
+  top: 55px;
+  animation: pulseHeart 1s infinite alternate;
+}
+
+.spo2-result {
+  position: absolute;
+  bottom: -40px;
+  left: 20px;
+  background: var(--primary-green);
+  color: #fff;
+  font-size: 0.9rem;
+  padding: 4px 8px;
+  border-radius: 10px;
+  font-weight: bold;
+  opacity: 1;
+}
+
+@keyframes pulseHeart {
+  0% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 10px rgba(96, 165, 250, 0.5));
+  }
+
+  100% {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 20px rgba(96, 165, 250, 1));
+  }
+}
+
+
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+
+  .about-intro-grid,
+  .why-grid,
+  .mission-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-section-title {
+    font-size: 2rem;
+  }
+}

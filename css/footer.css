@@ -1,0 +1,256 @@
+/* ============================================
+   FOOTER.CSS — KMS Technologies Footer Styles
+   ============================================ */
+
+.footer {
+    background: #111;
+    color: #ccc;
+    padding: 60px 20px 20px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 10px auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 2fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+@media (max-width: 992px) {
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 15px;
+    }
+    
+    .footer-col:nth-child(1),
+    .footer-col:nth-child(4) {
+        grid-column: span 2;
+    }
+
+    /* Limit Products list to 4 items on mobile */
+    .footer-col:nth-child(3) .footer-links li:nth-child(n+5) {
+        display: none;
+    }
+}
+
+.footer h4 {
+    color: var(--white);
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    transition: var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--primary-green);
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+}
+
+/* Social Icons */
+.footer-social {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.social-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ccc;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background: var(--tech-blue);
+    border-color: var(--tech-blue);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* Contact List Layout */
+.footer-contact-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 14px;
+    color: #aaa;
+    line-height: 1.5;
+}
+
+.footer-contact-list li i {
+    color: var(--sea-green);
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.footer-contact-list a {
+    color: #aaa;
+    transition: color 0.3s ease;
+}
+
+.footer-contact-list a:hover {
+    color: var(--primary-green);
+}
+
+/* View on Map Button */
+.footer-map-btn-wrap {
+    margin-top: 6px;
+}
+
+.footer-map-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 18px;
+    border: 1px solid rgba(255, 200, 0, 0.5);
+    border-radius: 25px;
+    color: #fbbf24 !important;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.footer-map-btn:hover {
+    background: rgba(251, 191, 36, 0.1);
+    border-color: #fbbf24;
+    transform: translateY(-2px);
+}
+
+.footer-map-btn i {
+    color: #fbbf24 !important;
+    margin-top: 0 !important;
+}
+
+/* GST */
+.footer-gst {
+    display: flex !important;
+    align-items: center !important;
+    margin-top: 6px;
+    font-size: 0.82rem;
+    letter-spacing: 0.5px;
+    color: #888 !important;
+    gap: 0 !important;
+}
+
+.footer-gst strong {
+    color: #bbb;
+    margin-left: 4px;
+    letter-spacing: 1px;
+}
+
+/* PDF Modal */
+.pdf-modal {
+    display: none;
+    position: fixed;
+    z-index: 99999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(8px);
+    align-items: center;
+    justify-content: center;
+}
+
+.pdf-modal.active {
+    display: flex;
+}
+
+.pdf-modal-content {
+    width: 90%;
+    max-width: 1000px;
+    height: 90vh;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    animation: modalZoomIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.pdf-modal-content iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.pdf-close-btn {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: 300;
+    cursor: pointer;
+    z-index: 100000;
+    transition: transform 0.2s;
+}
+
+.pdf-close-btn:hover {
+    transform: scale(1.2);
+}
+
+@keyframes modalZoomIn {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .pdf-modal-content {
+        width: 100vw;
+        height: 100vh;
+        max-width: none;
+        border-radius: 0;
+        margin: 0;
+    }
+
+    .pdf-close-btn {
+        top: 15px;
+        right: 15px;
+        background: rgba(0, 0, 0, 0.6);
+        width: 40px;
+        height: 40px;
+        line-height: 40px;
+        text-align: center;
+        border-radius: 50%;
+        font-size: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}

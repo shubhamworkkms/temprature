@@ -1,0 +1,213 @@
+/* ============================================
+   NAV.CSS — KMS Technologies Navigation Styles
+   ============================================ */
+
+/* TOP BAR */
+.top-bar {
+  background: var(--dark-blue);
+  color: var(--white);
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.top-bar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.top-bar .contact-info {
+  display: flex;
+  gap: 20px;
+}
+
+.top-bar i {
+  margin-right: 8px;
+  color: var(--sea-green);
+}
+
+.top-bar .social-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.quote-btn {
+  background: linear-gradient(135deg, var(--primary-green), var(--sea-green));
+  color: var(--white);
+  padding: 6px 18px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  transition: var(--transition);
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+  display: inline-block;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.quote-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+  color: var(--white);
+  filter: brightness(1.1);
+}
+
+/* NAVBAR */
+.navbar {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+  padding: 15px 0;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.nav-logo img {
+  height: 50px;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  color: var(--dark-blue);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.hamburger:hover {
+  color: var(--tech-blue);
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  margin-left: auto;
+}
+
+.nav-links li a {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 500;
+  color: var(--dark-blue);
+  text-transform: uppercase;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  position: relative;
+  transition: var(--transition);
+}
+
+.nav-links li a:hover {
+  color: var(--tech-blue);
+}
+
+.nav-links li a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background: linear-gradient(90deg, var(--primary-green), var(--tech-blue));
+  transition: var(--transition);
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+/* RESPONSIVE NAVBAR */
+@media (max-width: 768px) {
+  .top-bar .social-info {
+    display: none;
+  }
+
+  .top-bar .container {
+    justify-content: center;
+    padding: 5px 15px;
+  }
+
+  .top-bar .contact-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.85rem;
+  }
+
+  .hamburger {
+    display: block;
+    position: relative;
+    z-index: 1001;
+  }
+
+  .nav-actions {
+    gap: 12px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: -300px;
+    width: 260px;
+    height: 100vh;
+    background: #ffffff;
+    flex-direction: column;
+    padding: 20px 0;
+    box-shadow: 2px 5px 15px rgba(0, 0, 0, 0.08);
+    transition: left 0.3s ease-in-out;
+    z-index: 999;
+    align-items: flex-start;
+  }
+
+  .nav-links.active {
+    left: 0;
+  }
+
+  .nav-links li {
+    margin: 0;
+    text-align: left;
+    width: 100%;
+  }
+
+  .nav-links li a {
+    display: block;
+    padding: 15px 25px;
+    font-size: 1.05rem;
+    font-weight: 500;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  .nav-links li a:hover {
+    background-color: rgba(13, 71, 161, 0.05);
+    color: var(--tech-blue);
+  }
+
+  .nav-links li a:focus,
+  .nav-links li a:active {
+    background-color: rgba(13, 71, 161, 0.1);
+    color: var(--dark-blue);
+  }
+
+  .nav-links li a::after {
+    display: none;
+  }
+}
