@@ -31,12 +31,12 @@
                         <input type="text" name="product" placeholder="Product" required>
                     </div>
                     <div class="q-form-group">
-                        <label>Quantity *</label>
+                        <label>Quantity (in numbers) *</label>
                         <input type="number" name="quantity" placeholder="Quantity" required min="1" step="1" oninput="if(this.value < 1 && this.value !== '') this.value = ''">
                     </div>
                 </div>
                 <div class="q-form-group">
-                    <label>Your Messages(Address)</label>
+                    <label>Your Messages(Address) </label>
                     <textarea name="message" placeholder="Message" rows="4"></textarea>
                 </div>
                 <input type="hidden" name="subject" value="Quote Request from Website">
